@@ -18,10 +18,10 @@ import spotipy
 from spotipy.oauth2 import SpotifyClientCredentials
 import yt_dlp
 
-TG_TOKEN = '8251070037:AAHPol9jaEV_fxakk4CokVSFIj6euu3Qb0A' 
-SPOTIFY_ID = 'f393eda06b194ac7a2d9abbce01456e5'
-SPOTIFY_SECRET = 'd25a0d5feb5d49e585d6e7ebaabe0bee'
-SOUNDCLOUD_CLIENT_ID = 'MHDG7vIKasWstY0FaB07rK5WUoUjjCDC'
+TG_TOKEN = '' 
+SPOTIFY_ID = ''
+SPOTIFY_SECRET = ''
+SOUNDCLOUD_CLIENT_ID = ''
 SOUNDCLOUD_LIMIT = 10 
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
