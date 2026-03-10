@@ -1,21 +1,21 @@
 # MusicSearchBot
 
-Telegram бот для поиска и скачивания музыки. Ищет треки через Spotify и SoundCloud, отдаёт файл прямо в чат.
+Telegram bot for searching and downloading music. Finds tracks via Spotify and SoundCloud, sends the file directly to the chat.
 
-## Что умеет
+## Features
 
-- Поиск по названию трека или исполнителю
-- Скачивание через Spotify API и SoundCloud
-- Отправка аудиофайла с обложкой и метаданными
+- Search by track name or artist
+- Download via Spotify API and SoundCloud
+- Sends audio file with cover art and metadata
 
-## Стек
+## Stack
 
 - Python
 - Telegram Bot API
 - Spotify Web API
 - SoundCloud API
 
-## Запуск
+## Setup
 
 ```bash
 git clone https://github.com/rhriaziev/MusicSearchBot
@@ -23,16 +23,16 @@ cd MusicSearchBot
 pip install -r requiremets.txt
 ```
 
-Открой `venv.py` и впиши свои токены в переменные в начале файла, затем:
+Open `venv.py` and fill in your tokens in the variables at the top of the file, then:
 
 ```bash
 python venv.py
 ```
 
-## Использование
+## Usage
 
-Просто напиши боту название песни — он найдёт и скинет файл.
+Just send the bot a song name — it will find and send the file.
 
 ---
 
-> Сделано для личного использования. Работает нестабильно если API лимиты исчерпаны.
+> Built for personal use. May be unstable if API rate limits are exceeded.
